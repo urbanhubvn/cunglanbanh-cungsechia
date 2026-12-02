@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đăng ký – Cùng lăn bánh, Cùng sẻ chia</title>
+<meta name="description" content="Đăng ký tham gia Xmas Charity Ride Cùng lăn bánh – Cùng sẻ chia, 18–20.12.2026, Lat Valley Đà Lạt.">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--g:#0b3d2a;--g2:#0f4f37;--r:#c8202f;--c:#f6ead0;--o:#f47b20;--ink:#14231c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--g);color:var(--ink);font:16px/1.5 "Be Vietnam Pro",system-ui,sans-serif}
+.hero{background:linear-gradient(160deg,#16365f 0%,#0b3d2a 70%);color:var(--c);padding:28px 18px 22px;text-align:center}
+.hero small{display:block;color:#f3c27a;font-weight:600;letter-spacing:.02em}
+.hero h1{margin:6px 0 4px;font-size:clamp(28px,8vw,44px);line-height:1.05;font-weight:800}
+.hero p{margin:0;font-weight:600}
+.wrap{max-width:640px;margin:0 auto;padding:16px 14px 140px}
+.card{background:#fffdf7;border-radius:16px;padding:18px 16px;margin-bottom:14px;box-shadow:0 2px 0 rgba(0,0,0,.15)}
+.card h2{margin:0 0 12px;font-size:18px;color:var(--r)}
+label{display:block;font-weight:600;font-size:15px;margin:12px 0 4px}
+label .req{color:var(--r)}
+.hint{font-size:13px;color:#5b6b62;font-weight:400}
+input[type=text],input[type=tel],input[type=date],select{width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1.5px solid #cfc6b0;border-radius:10px;background:#fff;color:var(--ink)}
+input:focus,select:focus{outline:3px solid #f3c27a;border-color:var(--o)}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:10px;align-items:center;border:1.5px solid #cfc6b0;border-radius:12px;padding:12px;cursor:pointer;background:#fff}
+.opt input{width:20px;height:20px;accent-color:var(--r)}
+.opt:has(input:checked){border-color:var(--r);background:#fff3ef}
+.opt b{display:block}.opt span{font-size:14px;color:#5b6b62}
+.kids{display:grid;gap:10px}
+.kid{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1.5px solid #e4dcc7;border-radius:12px;padding:10px 12px}
+.kid div{font-size:14px}.kid b{font-size:15px}
+.step{display:flex;align-items:center;gap:6px}
+.step button{width:40px;height:40px;border-radius:10px;border:0;background:var(--g);color:#fff;font-size:22px;font-weight:800;cursor:pointer}
+.step output{width:28px;text-align:center;font-weight:800;font-size:18px}
+.lines{margin:0;padding:0;list-style:none;font-size:15px}
+.lines li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px dashed #e4dcc7}
+.lines li span:last-child{white-space:nowrap;font-weight:600}
+.pay{white-space:pre-wrap;background:#fff3ef;border:2px dashed var(--r);border-radius:12px;padding:12px;font-size:15px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--r);color:#fff;padding:12px 16px calc(12px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(0,0,0,.25)}
+.bar .in{max-width:640px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bar small{display:block;opacity:.85}
+.bar strong{font-size:clamp(22px,6vw,28px);white-space:nowrap}
+.bar button{border:0;border-radius:12px;background:var(--c);color:var(--r);font:inherit;font-weight:800;font-size:16px;padding:13px 18px;cursor:pointer;white-space:nowrap}
+.bar button:disabled{opacity:.6}
+.err{color:var(--r);font-weight:600;margin-top:10px}
+.done{text-align:center}
+.done .big{font-size:32px;font-weight:800;color:var(--r);margin:8px 0}
+.hide{display:none}
+.vqr{text-align:center;margin-top:14px}.vqr canvas{width:220px;height:220px;background:#fff;padding:8px;border-radius:12px;border:1.5px solid #e4dcc7}.vqr p{font-size:13px;color:#5b6b62;margin:6px 0 0}
+.bul{margin:0 0 8px;padding-left:20px}.bul li{margin:4px 0}
+.back{display:inline-block;margin-top:10px;color:#f3c27a;font-weight:600;font-size:14px}
+</style></head><body>
+<header class="hero"><small>URBAN HUB TRÂN TRỌNG MỜI THAM GIA</small><h1>Cùng lăn bánh<br>Cùng sẻ chia</h1><p>18 – 20.12.2026 · Lat Valley – Đà Lạt</p><a class="back" href="../">← Xem thông tin chương trình</a></header>
+<main class="wrap" id="formView">
+<section class="card"><h2>1. Thông tin rider</h2>
+<label>Họ và tên <span class="req">*</span></label><input type="text" id="name" autocomplete="name">
+<label>Nickname rider <span class="req">*</span></label><input type="text" id="nick">
+<label>Số điện thoại / Zalo <span class="req">*</span></label><input type="tel" id="phone" autocomplete="tel">
+<label>Giới tính <span class="req">*</span></label>
+<div class="opts" style="grid-template-columns:1fr 1fr"><label class="opt"><input type="radio" name="gender" value="nam"><b>Nam</b></label><label class="opt"><input type="radio" name="gender" value="nu"><b>Nữ</b></label></div>
+<label>Ngày sinh <span class="req">*</span></label><input type="date" id="dob">
+<label>Số CCCD <span class="req">*</span></label><input type="text" id="cid" inputmode="numeric">
+<label>Ngày cấp CCCD <span class="req">*</span></label><input type="date" id="cidDate">
+<label>Dòng xe sử dụng <span class="req">*</span></label><input type="text" id="bike" placeholder="VD: Triumph Scrambler 1200">
+</section>
+<section class="card"><h2>2. Bạn đồng hành <span class="hint">(nếu có)</span></h2>
+<label>Họ và tên bạn đồng hành</label><input type="text" id="cName">
+<div id="compMore" class="hide">
+<label>Số CCCD bạn đồng hành <span class="req">*</span></label><input type="text" id="cId" inputmode="numeric">
+<label>Ngày cấp CCCD bạn đồng hành <span class="req">*</span></label><input type="date" id="cIdDate">
+</div></section>
+<section class="card"><h2>3. Trẻ em đi kèm</h2>
+<div class="kids">
+<div class="kid"><div><b>Dưới 5 tuổi</b><br>Miễn phí, ngủ chung với bố mẹ</div><div class="step"><button type="button" data-k="k0" data-d="-1">−</button><output id="k0">0</output><button type="button" data-k="k0" data-d="1">+</button></div></div>
+<div class="kid"><div><b>Từ 5 tuổi, cao dưới 1,30 m</b><br>60% giá tour người lớn</div><div class="step"><button type="button" data-k="k5" data-d="-1">−</button><output id="k5">0</output><button type="button" data-k="k5" data-d="1">+</button></div></div>
+<div class="kid"><div><b>Cao từ 1,30 m</b><br>Tính như người lớn</div><div class="step"><button type="button" data-k="k130" data-d="-1">−</button><output id="k130">0</output><button type="button" data-k="k130" data-d="1">+</button></div></div>
+</div></section>
+<section class="card"><h2>4. Phòng ở <span class="req">*</span></h2>
+<div class="opts">
+<label class="opt"><input type="radio" name="room" value="ghep" checked><div><b>Phòng ghép · 5.800.000đ/khách</b><span>2 khách/phòng</span></div></label>
+<label class="opt"><input type="radio" name="room" value="don"><div><b>Phòng đơn · 6.800.000đ/khách</b><span>1 khách/phòng</span></div></label>
+</div></section>
+<section class="card"><h2>5. Chi phí của bạn</h2>
+<ul class="lines" id="lines"></ul>
+<p class="hint">Bao gồm 2 đêm lưu trú tại Lat Valley, các bữa ăn và tiệc Gala Dinner (không gồm bữa trưa ngày về), xe van hậu cần và kỹ thuật viên đồng hành.</p>
+</section>
+<section class="card"><h2>6. Thông tin chuyển khoản</h2><div class="pay" id="pay">Đang tải…</div><div class="vqr"><canvas id="vqr" width="264" height="264"></canvas><p>Quét mã VietQR bằng app ngân hàng để chuyển khoản<br>VIB · BÙI THỤY ĐOAN TRINH</p></div></section>
+<section class="card"><h2>7. CÙNG CHUNG TAY MANG ĐẾN GIÁNG SINH CHO CÁC EM</h2>
+<p style="margin:0 0 8px">Bên cạnh việc tham gia chuyến đi, Urban Hub rất mong nhận được sự chung tay của <b>Quý Mạnh Thường Quân (tuỳ lòng hảo tâm)</b> thông qua:</p>
+<ul class="bul"><li><b>Đóng góp kinh phí:</b> Hỗ trợ tổ chức sân chơi và các hoạt động dành cho trẻ em.</li><li><b>Ủng hộ quà tặng hiện vật:</b> Những món quà và vật dụng vui chơi dành cho các em nhỏ.</li></ul>
+<p style="margin:0 0 8px">Quý Mạnh Thường Quân vui lòng liên hệ <b>Hotline 090 749 8788</b> để được hướng dẫn đóng góp và đồng hành cùng chương trình.</p>
+<p style="margin:0 0 8px">Hãy cùng Urban Hub biến niềm đam mê xê dịch thành những điều tốt đẹp, và cùng nhau tạo nên một mùa Giáng sinh thật đáng nhớ!</p>
+<p style="margin:0"><b>Trân trọng cảm ơn và hẹn gặp Quý Biker trên hành trình!</b></p></section>
+<p class="err" id="err" role="alert"></p>
+</main>
+<main class="wrap hide" id="doneView"><section class="card done">
+<h2>Đăng ký thành công!</h2><p>Số tiền cần chuyển khoản</p><div class="big" id="doneTotal"></div>
+<div class="pay" id="pay2" style="text-align:left"></div><div class="vqr"><canvas id="vqr2" width="264" height="264"></canvas><p>Quét mã VietQR để chuyển khoản</p></div>
+<p><b>Trân trọng cảm ơn và hẹn gặp Quý Biker trên hành trình!</b></p>
+</section></main>
+<div class="bar" id="bar"><div class="in"><div><small>Tổng cộng</small><strong id="total">5.800.000đ</strong></div><button id="send" type="button">Gửi đăng ký</button></div></div>
+<script>
+{
+const P={ghep:5800000,don:6800000};
+const K={k0:0,k5:0,k130:0};
+const $=function(id){return document.getElementById(id)};
+const fmt=function(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+'đ'};
+const val=function(n){const e=document.querySelector('input[name='+n+']:checked');return e?e.value:''};
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function calc(){
+  const room=val('room')||'ghep',p=P[room],comp=$('cName').value.trim()?1:0;
+  const kid=Math.round(p*0.6);
+  const rows=[['Rider ('+(room==='don'?'phòng đơn':'phòng ghép')+')',p]];
+  if(comp)rows.push(['Bạn đồng hành',p]);
+  if(K.k130)rows.push([K.k130+' bé cao từ 1,30 m × '+fmt(p),p*K.k130]);
+  if(K.k5)rows.push([K.k5+' bé từ 5 tuổi, dưới 1,30 m × '+fmt(kid),kid*K.k5]);
+  if(K.k0)rows.push([K.k0+' bé dưới 5 tuổi',0]);
+  const total=rows.reduce(function(a,r){return a+r[1]},0);
+  $('lines').innerHTML=rows.map(function(r){return '<li><span>'+esc(r[0])+'</span><span>'+fmt(r[1])+'</span></li>'}).join('')+'<li><span><b>Tổng cộng</b></span><span><b>'+fmt(total)+'</b></span></li>';
+  $('total').textContent=fmt(total);
+  $('compMore').classList.toggle('hide',!comp);
+  return total;
+}
+document.querySelectorAll('.step button').forEach(function(b){b.addEventListener('click',function(){const k=b.dataset.k;K[k]=Math.max(0,Math.min(6,K[k]+Number(b.dataset.d)));$(k).textContent=K[k];calc()})});
+document.querySelectorAll('input').forEach(function(i){i.addEventListener('input',calc);i.addEventListener('change',calc)});
+calc();
+const API='https://script.google.com/macros/s/AKfycbw358GqOlge_bXGEUU2xyBce5RgpQpEwLBp8oeyBpjNBLgy4yjrtkx24MSZRzBNJ1E/exec';
+const QB='33:fe85e0bfc15e14906e84730bb75a5085dba3248aec10a29107faaaaafe01b0d200b71cdaa5ec688a3dcffa9748a591f64b147613190ccac74e071d36cb1440116b2c2e258870d4cbb806cdfe1064cd199221bdef63a1078fd9b3009a1abc92d3598fe09633c9ff0052f7c73fb0806a9051c0917ba455afbdd4a122eaeb70d22904bf33cffea9ea790';
+function drawQR(id){const c=$(id);if(!c)return;const p=QB.split(':'),n=Number(p[0]);let b='';p[1].split('').forEach(function(h){b+=parseInt(h,16).toString(2).padStart(4,'0')});const x=c.getContext('2d'),s=Math.floor(c.width/(n+4)),o=Math.floor((c.width-s*n)/2);x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.fillStyle='#000';for(let i=0;i<n*n;i++){if(b[i]==='1')x.fillRect(o+(i%n)*s,o+Math.floor(i/n)*s,s,s)}}
+drawQR('vqr');drawQR('vqr2');
+const FALL='Vui lòng liên hệ Hotline 090 749 8788 để nhận thông tin chuyển khoản.';
+fetch(API+'?info=1').then(function(r){return r.json()}).then(function(r){const t=r&&r.pay?r.pay:FALL;$('pay').textContent=t;$('pay2').textContent=t}).catch(function(){$('pay').textContent=FALL;$('pay2').textContent=FALL});
+$('send').addEventListener('click',function(){
+  $('err').textContent='';
+  const d={name:$('name').value,nick:$('nick').value,phone:$('phone').value,gender:val('gender'),dob:$('dob').value,id:$('cid').value,idDate:$('cidDate').value,bike:$('bike').value,cName:$('cName').value.trim(),cId:$('cId').value,cIdDate:$('cIdDate').value,k0:K.k0,k5:K.k5,k130:K.k130,room:val('room')};
+  const miss=['name','nick','phone','gender','dob','id','idDate','bike','room'].filter(function(k){return !String(d[k]||'').trim()});
+  if(d.cName&&(!d.cId.trim()||!d.cIdDate))miss.push('comp');
+  if(miss.length){$('err').textContent='Vui lòng điền đủ các mục có dấu * (kể cả CCCD bạn đồng hành nếu có).';$('err').scrollIntoView({behavior:'smooth',block:'center'});return}
+  const total=calc();
+  $('send').disabled=true;$('send').textContent='Đang gửi…';
+  fetch(API,{method:'POST',body:JSON.stringify(d)}).then(function(r){return r.json()}).then(function(r){
+    if(!r||r.error)throw new Error(r&&r.error?r.error:'lỗi máy chủ');
+    $('doneTotal').textContent=fmt(r.total||total);
+    $('formView').classList.add('hide');$('doneView').classList.remove('hide');$('bar').classList.add('hide');window.scrollTo(0,0);
+  }).catch(function(e){
+    $('send').disabled=false;$('send').textContent='Gửi đăng ký';
+    $('err').textContent='Chưa gửi được: '+(e&&e.message?e.message:'lỗi mạng')+'. Vui lòng thử lại hoặc gọi Hotline 090 749 8788.';
+  });
+});
+}
+</script></body></html>
